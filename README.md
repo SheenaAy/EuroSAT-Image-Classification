@@ -1,3 +1,7 @@
+# Deep Learning Project
+Project by: Shaheen - MS AI and Intelligent Systems, Atlas University, Turkey.
+
+
 # EuroSAT Image Classification with Biophysical Index Stacking
 
 An optimized deep learning and feature engineering pipeline for satellite image classification on the **EuroSAT** dataset. Developed in Google Colab, this project demonstrates how stacking biophysical spectral indices onto satellite imagery enables higher classification accuracy while reducing compute resource requirements.
