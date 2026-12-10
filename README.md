@@ -57,11 +57,3 @@ To execute the notebook, you will need a Jupyter environment (such as Google Col
 1. **Data Ingestion**: Loading EuroSAT land-cover satellite patch imagery.
 2. **Index Stacking**: Extracting biophysical indices to construct stacked multi-channel feature tensors.
 3. **Model Training & Evaluation**: Training classifiers on the index-stacked data to achieve higher accuracy with lower compute overhead.
-
----
-
-## Repository Information
-
-- **Author / Maintainer**: SheenaAy
-- **Repository**: EuroSAT-Image-Classification
-- **Primary Language**: Jupyter Notebook (100%)
